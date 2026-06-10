@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Game UI palette -->
+    <color name="game_bg_top">#FF1B1038</color>
+    <color name="game_bg_bottom">#FF0C0820</color>
+    <color name="game_card">#FF241A44</color>
+    <color name="game_card_locked">#FF18142E</color>
+    <color name="game_accent">#FF00E5A0</color>
+    <color name="game_accent_dark">#FF00B37E</color>
+    <color name="game_accent2">#FF7C4DFF</color>
+    <color name="game_gold">#FFFFC83D</color>
+    <color name="game_text">#FFFFFFFF</color>
+    <color name="game_text_muted">#FF9A93B8</color>
+    <color name="game_locked">#FF564F72</color>
+</resources>

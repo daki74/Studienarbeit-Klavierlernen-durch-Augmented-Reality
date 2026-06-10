@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Studienarbeit</string>
+    <string name="reset_short">Reset</string>
+    <string name="practice">Practice</string>
+    <string name="stop_practice">Stop</string>
+
+    <!-- Game menu / progression -->
+    <string name="game_title">AR PIANO</string>
+    <string name="game_subtitle">Lerne Klavier in Augmented Reality</string>
+    <string name="menu_play">▶  Spielen</string>
+    <string name="progress_title">Dein Weg</string>
+    <string name="progress_subtitle">Hol dir 3 Sterne, um das nächste Lied freizuschalten</string>
+    <string name="locked_hint">Erreiche 3 Sterne im vorherigen Lied, um dieses freizuschalten.</string>
+    <string name="play_node">Spielen</string>
+    <string name="back">Zurück</string>
+</resources>
